@@ -56,6 +56,9 @@ body {
   position: fixed;
   top: 90%;
   right: 20%;
+  font-size: 25px;
+  /*
+  */
 }
 
 a {
