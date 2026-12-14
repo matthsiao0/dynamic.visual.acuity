@@ -1,0 +1,82 @@
+body {
+  background: black;
+}
+
+
+#bg {
+  background:black;
+  border-color: black;
+  /*
+  border-width: 50px;
+  border-style: solid;
+  */
+}
+
+#ball {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  text-align:center;
+  justify-content: center;
+  background:white;
+  border-radius: 80%;
+  font-size: 30px;
+  color: white;
+}
+
+#t {
+  color: black;
+}
+
+#curSpeedMs {
+  color: white;
+  opacity: 30%;
+  font-size: 30px;
+  position: fixed;
+  top: 70%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+}
+
+#controls {
+  position:fixed;
+  top: 80%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  /*
+  width: 800px;
+  */
+}
+
+#spu, #spd {
+  opacity: 0.3;
+  width: 100px;
+  height: 100px;
+  border-radius: 80%;
+  background-color: black;
+  color: white;
+  font-size: 20px;
+  border-style: solid;
+  border-color: white;
+}
+
+#extLinks {
+  position: fixed;
+  top: 90%;
+  right: 20%;
+}
+
+a {
+  color: white;
+  opacity: 30%;
+}
+
+@media (hover: hover) {
+  a:hover {
+    opacity: 1;
+    /*
+    */
+  }
+}

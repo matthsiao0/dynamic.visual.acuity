@@ -1,71 +1,26 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>hi</title>
+      <title>dynamic visual acuity</title>
+      <link rel="stylesheet" href="main.style.css">
     </head>
     <body>
-        <div id="bg" style="background:black; border-color: black; border-width: 50px; border-style: solid;">
-            <div id="ball" style="position: absolute; width: 100px; height: 100px; text-align:center; justify-content: center; background:white; border-radius: 80%; font-size: 30px; color: white">
-                <p id="t" style="color: black"></p>
-            </div>
-            <div id="controls" style="position:fixed; top: 80%; left: 40%; width: 800px;">
-                <button id="spu" style="opacity: 0.3; width: 100px; height: 100px; border-radius: 80%; background-color: black; color: white; font-size: 80px; border-style: solid; border-color: white" onclick="change_speed('u')">+</button>
-                <button id="spd" style="opacity: 0.3; width: 100px; height: 100px; border-radius: 80%; background-color: black; color: white; font-size: 80px; border-style: solid; border-color: white;" onClick="change_speed('d')">-</button>
+      <div id="bg">
+        <div id="ball">
+          <p id="t"></p>
+        </div>
+        <p id="curSpeedMs"></p>
+        <div id="controls">
+                <button id="spu">+100ms</button>
+                <button id="spd">-100ms</button>
             </div>
         </div>
-        <script>
-            const bg = document.getElementById("bg")
-            const ball = document.getElementById("ball")
-            const t = document.getElementById("t")
-            var inn_w = window.innerWidth
-            var inn_h = window.innerHeight
 
-            bg.style.width = inn_w + "px"
-            bg.style.height = inn_h + "px"
+        <div id="extLinks">
+          <a id="githubLink" href="https://github.com/matthsiao0/dynamic.visual.acuity" target="_blank">source code</a>
+        </div>
 
-            t.innerHTML = "w"
+        <script src="main.game.js"></script>
 
-            let s = ""
-            for (var i = 0; i < 26; ++i) {
-                s += String.fromCharCode(i + 65)
-                s += String.fromCharCode(i + 97)
-            }
-
-            function change_bg_size() {
-                inn_w = window.innerWidth
-                inn_h = window.innerHeight
-                bg.style.width = inn_w + "px"
-                bg.style.height = inn_h + "px"
-            }
-
-            function game() {
-                ball.style.top = Math.min(Math.random() * inn_h, inn_h - 200) + "px"
-                ball.style.left = Math.min(Math.random() * inn_w, inn_w - 200) + "px"
-                t.innerHTML = s.charAt(Math.random() * 51)
-            }
-
-	    let interval_id
-	    let speed = 800
-
-            interval_id = setInterval(
-                game,
-                speed
-            )
-
-	    function change_speed(control) {
-		control == 'u' ? speed += 100: speed -= 100
-		clearInterval(interval_id)
-		restart()
-	    }
-
-	    function restart() {
-		interval_id = setInterval(
-		    game,
-		    speed
-	        )
-	    }
-
-            addEventListener("resize", (e) => change_bg_size())
-        </script>
     </body>
 </html>
