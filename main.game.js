@@ -1,11 +1,7 @@
-const bg = document.getElementById("bg")
 const ball = document.getElementById("ball")
 const t = document.getElementById("t")
 var inn_w = window.innerWidth
 var inn_h = window.innerHeight
-
-bg.style.width = inn_w + "px"
-bg.style.height = inn_h + "px"
 
 t.innerHTML = "w"
 
@@ -18,8 +14,6 @@ for (var i = 0; i < 26; ++i) {
 function change_bg_size() {
   inn_w = window.innerWidth
   inn_h = window.innerHeight
-  bg.style.width = inn_w + "px"
-  bg.style.height = inn_h + "px"
 }
 
 function game() {

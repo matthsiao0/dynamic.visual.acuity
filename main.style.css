@@ -2,16 +2,6 @@ body {
   background: black;
 }
 
-
-#bg {
-  background:black;
-  border-color: black;
-  /*
-  border-width: 50px;
-  border-style: solid;
-  */
-}
-
 #ball {
   position: absolute;
   width: 100px;
