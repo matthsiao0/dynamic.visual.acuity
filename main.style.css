@@ -18,24 +18,34 @@ body {
   color: black;
 }
 
+#gameInfo {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  align-items: center;
+  left: 50%;
+  bottom: 0;
+  transform: translate(-50%, -5%);
+}
+
 #curSpeedMs {
   color: white;
   opacity: 30%;
   font-size: 30px;
+  object-fit: cover;
+  /*
   position: fixed;
   top: 70%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  object-fit: cover;
+  */
 }
 
 #controls {
+  object-fit: cover;
+  /*
   position:fixed;
   top: 80%;
   left: 50%;
   transform: translate(-50%, -50%);
-  object-fit: cover;
-  /*
   width: 800px;
   */
 }
@@ -52,15 +62,6 @@ body {
   border-color: white;
 }
 
-#extLinks {
-  position: fixed;
-  top: 90%;
-  right: 20%;
-  font-size: 25px;
-  /*
-  */
-}
-
 a {
   color: white;
   opacity: 30%;
@@ -71,5 +72,25 @@ a {
     opacity: 1;
     /*
     */
+  }
+}
+
+/* responsive */
+@media (min-width: 1024px) {
+  #githubLink {
+    font-size: 2vw;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 1023px) {
+  #githubLink {
+    font-size: 4vw;
+  }
+}
+
+
+@media (max-width: 599px) {
+  #githubLink {
+    font-size: 5vw;
   }
 }
